@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Kosim | Industrial Engineering Aspirant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .text-cyan-custom { color: #22d3ee; }
+        .bg-cyan-custom { background-color: #22d3ee; }
+        .border-cyan-custom { border-color: #22d3ee; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100">
+
+    <!-- Navigasi -->
+    <nav class="glass-nav fixed w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-extrabold tracking-tighter">
+                AK<span class="text-cyan-custom">.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-cyan-custom transition">Beranda</a>
+                <a href="#about" class="hover:text-cyan-custom transition">Profil</a>
+                <a href="#pendidikan" class="hover:text-cyan-custom transition">Pendidikan</a>
+                <a href="#pengalaman" class="hover:text-cyan-custom transition">Pengalaman</a>
+                <a href="#skills" class="hover:text-cyan-custom transition">Keahlian</a>
+                <a href="#kontak" class="hover:text-cyan-custom transition">Kontak</a>
+            </div>
+            <a href="https://www.linkedin.com/in/abdul-kosim-1196503b7/" target="_blank" class="bg-cyan-custom text-slate-900 px-5 py-2 rounded-full text-sm font-bold hover:bg-cyan-400 transition">Resume</a>
+        </div>
+    </nav>
+
+    <!-- Bagian Hero -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 text-center pt-20">
+            <div class="mb-8 flex justify-center">
+                <!-- Foto Profil dari User (Simulasi URL ke asset yang diunggah) -->
+                <div class="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-cyan-custom p-1 overflow-hidden bg-slate-800">
+                    <img src="https://api.screenshotmachine.com/?key=ca7481&url=https://storage.googleapis.com/contextual-api-public-assets/Screenshot_2026-05-06_1.57.23_PM_1778050827200-CjzwtpPm.jpg&dimension=1024x768" alt="Abdul Kosim" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">
+                I'm Abdul <span class="text-cyan-custom">Kosim</span>
+            </h1>
+            <p class="text-2xl md:text-3xl font-light mb-6 text-slate-300">
+                <span id="typewriter" class="font-semibold text-cyan-custom"></span>
+            </p>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto mb-10 text-slate-400 leading-relaxed italic">
+                "Bridging Industrial Technology and Digital Administration through Creative Solutions & Leadership Excellence."
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <a href="#about" class="w-full md:w-auto bg-cyan-custom text-slate-900 px-8 py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-cyan-400 transition">
+                    Lihat Profil <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="#kontak" class="w-full md:w-auto border border-cyan-custom text-cyan-custom px-8 py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-cyan-500 hover:text-slate-900 transition">
+                    Hubungi Saya <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <!-- Indikator Scroll -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-50 animate-float">
+            <span class="text-[10px] tracking-widest mb-2 font-bold uppercase">SCROLL</span>
+            <div class="w-px h-12 bg-cyan-custom"></div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="about" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                        <span class="w-12 h-1 bg-cyan-custom"></span> About Me
+                    </h2>
+                    <p class="text-xl font-semibold text-cyan-custom mb-4 leading-snug">
+                        Industrial Engineering Aspirant | Specialist Technical & Digital
+                    </p>
+                    <div class="space-y-4 text-slate-400 leading-relaxed">
+                        <p>Lulusan baru yang berdedikasi tinggi dengan kombinasi keahlian unik di bidang teknis, administrasi digital, dan sains. Memiliki minat mendalam di bidang Kimia Fisika serta pemahaman teknis dalam mekanik otomotif.</p>
+                        <p>Terampil mengelola administrasi digital (MS Office & Google Workspace) dan berpengalaman dalam produksi konten kreatif. Individu yang adaptif, disiplin, dan siap memberikan kontribusi maksimal baik dalam operasional lapangan maupun administratif.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 shadow-xl">
+                    <h3 class="text-xl font-bold mb-6 text-white">Data Personal</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between border-b border-slate-700 pb-2">
+                            <span class="text-slate-500">Pendidikan Terakhir</span>
+                            <span class="font-medium">SMA Negeri 1 Subang</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2">
+                            <span class="text-slate-500">WhatsApp</span>
+                            <span class="font-medium">085143341905</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2">
+                            <span class="text-slate-500">Asal/KTP</span>
+                            <span class="font-medium">Kuningan</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2">
+                            <span class="text-slate-500">TOEFL Score</span>
+                            <span class="font-medium">493 (2026)</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-700 pb-2">
+                            <span class="text-slate-500">Lokasi Kerja</span>
+                            <span class="font-medium text-cyan-custom">Dimana saja</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Riwayat Pendidikan -->
+    <section id="pendidikan" class="py-24 bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Riwayat Sekolah</h2>
+            <div class="space-y-6">
+                <!-- Item Pendidikan -->
+                <div class="grid md:grid-cols-4 gap-4 bg-slate-900 p-6 rounded-xl border-l-4 border-cyan-custom shadow-lg">
+                    <div class="text-cyan-custom font-bold">2026 - Sekarang</div>
+                    <div class="font-bold text-white">Universitas Pamulang</div>
+                    <div class="text-slate-400">Teknik Industri</div>
+                    <div class="text-slate-500 italic">Kota Tangerang Selatan, Banten</div>
+                </div>
+                <div class="grid md:grid-cols-4 gap-4 bg-slate-900 p-6 rounded-xl border-l-4 border-slate-700">
+                    <div class="text-slate-500 font-bold">2023 - 2026</div>
+                    <div class="font-bold text-white">SMA Negeri 1 Subang</div>
+                    <div class="text-slate-400">Sekolah Menengah Atas</div>
+                    <div class="text-slate-500 italic">Kuningan, Jawa Barat</div>
+                </div>
+                <div class="grid md:grid-cols-4 gap-4 bg-slate-900 p-6 rounded-xl border-l-4 border-slate-700">
+                    <div class="text-slate-500 font-bold">2020 - 2023</div>
+                    <div class="font-bold text-white">SMP Negeri 1 Subang</div>
+                    <div class="text-slate-400">Sekolah Menengah Pertama</div>
+                    <div class="text-slate-500 italic">Kuningan, Jawa Barat</div>
+                </div>
+                <div class="grid md:grid-cols-4 gap-4 bg-slate-900 p-6 rounded-xl border-l-4 border-slate-700">
+                    <div class="text-slate-500 font-bold">2014 - 2020</div>
+                    <div class="font-bold text-white">SD Negeri Bangun Jaya</div>
+                    <div class="text-slate-400">Sekolah Dasar</div>
+                    <div class="text-slate-500 italic">Kuningan, Jawa Barat</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Pengalaman -->
+    <section id="pengalaman" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Pengalaman & Organisasi</h2>
+            <div class="max-w-4xl mx-auto space-y-12">
+                <!-- Pengalaman 1 -->
+                <div class="relative pl-10 border-l-2 border-slate-700 pb-12">
+                    <div class="absolute -left-[11px] top-0 w-5 h-5 bg-cyan-custom rounded-full ring-4 ring-slate-900"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <h3 class="text-xl font-bold text-white">Ketua Kelas</h3>
+                        <span class="text-cyan-custom font-medium">2020 - 2026 (6 Tahun)</span>
+                    </div>
+                    <p class="text-slate-400 font-semibold mb-3">SMP Negeri 1 Subang & SMA Negeri 1 Subang</p>
+                    <ul class="list-disc list-inside text-slate-400 space-y-2 text-sm md:text-base leading-relaxed">
+                        <li>Mengoordinasi seluruh kegiatan kelas dan menjembatani komunikasi antara pihak sekolah, guru, dan rekan siswa secara konsisten.</li>
+                        <li>Menjaga kedisiplinan anggota kelas dan memastikan kelancaran penyampaian informasi dari sekolah.</li>
+                        <li>Dipercaya memimpin selama 6 tahun berturut-turut, mencerminkan integritas dan kepemimpinan tinggi.</li>
+                    </ul>
+                </div>
+
+                <!-- Pengalaman 2 -->
+                <div class="relative pl-10 border-l-2 border-slate-700">
+                    <div class="absolute -left-[11px] top-0 w-5 h-5 bg-cyan-custom rounded-full ring-4 ring-slate-900"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <h3 class="text-xl font-bold text-white">Ketua Kelompok Tugas</h3>
+                        <span class="text-cyan-custom font-medium">2020 - 2026</span>
+                    </div>
+                    <p class="text-slate-400 font-semibold mb-3">SMP & SMA — Berbagai Mata Pelajaran</p>
+                    <ul class="list-disc list-inside text-slate-400 space-y-2 text-sm md:text-base leading-relaxed">
+                        <li>Memimpin koordinasi anggota tim dalam menyelesaikan berbagai proyek akademik secara terstruktur dan tepat waktu.</li>
+                        <li>Membagi tugas secara efektif memastikan setiap anggota berkontribusi optimal dan hasil akhir memenuhi standar kualitas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Skills, Bahasa, Karakter -->
+    <section id="skills" class="py-24 bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-16 text-center">Kompetensi & Karakter</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Bahasa & Karakter -->
+                <div class="space-y-8">
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-700">
+                        <h3 class="text-xl font-bold mb-6 flex items-center gap-2"><i class="fa-solid fa-language text-cyan-custom"></i> Bahasa</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3"><span class="w-2 h-2 bg-cyan-custom rounded-full"></span> Bahasa Indonesia (Aktif)</li>
+                            <li class="flex items-center gap-3"><span class="w-2 h-2 bg-slate-600 rounded-full"></span> Bahasa Sunda (Pasif)</li>
+                            <li class="flex items-center gap-3"><span class="w-2 h-2 bg-slate-600 rounded-full"></span> Bahasa English (Dasar)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-700">
+                        <h3 class="text-xl font-bold mb-6 flex items-center gap-2"><i class="fa-solid fa-user-check text-cyan-custom"></i> Karakter</h3>
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Pekerja Keras</span>
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Jujur</span>
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Teliti</span>
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Cepat Belajar</span>
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Disiplin</span>
+                            <span class="bg-slate-800 px-3 py-2 rounded border border-slate-700">Adaptif</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keahlian Teknis & Hobi -->
+                <div class="md:col-span-2 space-y-8">
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-700">
+                        <h3 class="text-xl font-bold mb-8 flex items-center gap-2"><i class="fa-solid fa-star text-cyan-custom"></i> Pencapaian & Keahlian Tambahan</h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="p-4 bg-slate-800 rounded-xl border border-slate-700">
+                                <h4 class="text-cyan-custom font-bold mb-2">YouTube Content Creator</h4>
+                                <p class="text-sm text-slate-400">2,000+ Subscribers organik. Produksi & edit mandiri.</p>
+                            </div>
+                            <div class="p-4 bg-slate-800 rounded-xl border border-slate-700">
+                                <h4 class="text-cyan-custom font-bold mb-2">Agen BRILink</h4>
+                                <p class="text-sm text-slate-400">Pengalaman mengelola transaksi keuangan digital masyarakat.</p>
+                            </div>
+                            <div class="p-4 bg-slate-800 rounded-xl border border-slate-700">
+                                <h4 class="text-cyan-custom font-bold mb-2">Multidisiplin</h4>
+                                <p class="text-sm text-slate-400">Adaptif di bidang Perkantoran, Media, & Mekanik Otomotif.</p>
+                            </div>
+                            <div class="p-4 bg-slate-800 rounded-xl border border-slate-700">
+                                <h4 class="text-cyan-custom font-bold mb-2">Hobi & Eksplorasi</h4>
+                                <p class="text-sm text-slate-400">Menyanyi, Editing Video Musik, & Eksplorasi Mekanika Otomotif.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-700 flex flex-col md:flex-row justify-between items-center gap-6">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Ketersediaan Bekerja</h3>
+                            <p class="text-slate-400">Siap berkontribusi secara Full-time atau Shift di area Bogor & sekitarnya.</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <span class="bg-green-500/20 text-green-400 px-4 py-2 rounded-full font-bold text-xs">SIAP SEGERA</span>
+                            <span class="bg-cyan-500/20 text-cyan-400 px-4 py-2 rounded-full font-bold text-xs">BOGOR & SEKITARNYA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="kontak" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-gradient-to-br from-slate-800 to-slate-900 p-12 rounded-3xl border border-slate-700 shadow-2xl">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4">Informasi Kontak</h2>
+                    <p class="text-slate-400">Mari terhubung untuk kolaborasi profesional</p>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    <a href="https://wa.me/6285143341905" target="_blank" class="p-8 bg-slate-900 rounded-2xl border border-slate-700 hover:border-cyan-custom transition group">
+                        <i class="fa-brands fa-whatsapp text-4xl text-green-500 mb-4 group-hover:scale-110 transition"></i>
+                        <h4 class="font-bold mb-1">WhatsApp</h4>
+                        <p class="text-xs text-slate-500">0851-4334-1905</p>
+                    </a>
+                    <a href="mailto:abdulkaimengkas@gmail.com" class="p-8 bg-slate-900 rounded-2xl border border-slate-700 hover:border-cyan-custom transition group">
+                        <i class="fa-solid fa-envelope text-4xl text-red-500 mb-4 group-hover:scale-110 transition"></i>
+                        <h4 class="font-bold mb-1">Email</h4>
+                        <p class="text-xs text-slate-500">abdulkaimengkas@gmail.com</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/abdul-kosim-1196503b7/" target="_blank" class="p-8 bg-slate-900 rounded-2xl border border-slate-700 hover:border-cyan-custom transition group">
+                        <i class="fa-brands fa-linkedin text-4xl text-blue-500 mb-4 group-hover:scale-110 transition"></i>
+                        <h4 class="font-bold mb-1">LinkedIn</h4>
+                        <p class="text-xs text-slate-500">Profil Profesional</p>
+                    </a>
+                    <a href="https://youtube.com/@Engkosjayaejchannel" target="_blank" class="p-8 bg-slate-900 rounded-2xl border border-slate-700 hover:border-cyan-custom transition group">
+                        <i class="fa-brands fa-youtube text-4xl text-red-600 mb-4 group-hover:scale-110 transition"></i>
+                        <h4 class="font-bold mb-1">YouTube</h4>
+                        <p class="text-xs text-slate-500">2,000+ Subs</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <p>&copy; 2026 Abdul Kosim. All rights reserved.</p>
+            <p class="mt-2">Industrial Engineering | Digital Specialist</p>
+        </div>
+    </footer>
+
+    <script>
+        // Efek Typewriter
+        const roles = ["Industrial Engineering", "Technical Specialist", "YouTube Creator", "Lead Coordinator"];
+        let i = 0;
+        let j = 0;
+        let currentRole = "";
+        let isDeleting = false;
+        const typewriterElement = document.getElementById("typewriter");
+
+        function type() {
+            currentRole = roles[i];
+            if (isDeleting) {
+                typewriterElement.textContent = currentRole.substring(0, j - 1);
+                j--;
+                if (j === 0) {
+                    isDeleting = false;
+                    i = (i + 1) % roles.length;
+                }
+            } else {
+                typewriterElement.textContent = currentRole.substring(0, j + 1);
+                j++;
+                if (j === currentRole.length) {
+                    isDeleting = true;
+                    setTimeout(type, 2000); // Tunggu sebentar setelah selesai mengetik
+                    return;
+                }
+            }
+            setTimeout(type, isDeleting ? 50 : 150);
+        }
+
+        // Jalankan saat window dimuat
+        window.onload = function() {
+            type();
+            
+            // Efek Navbar saat scroll
+            window.addEventListener('scroll', function() {
+                const nav = document.querySelector('nav');
+                if (window.scrollY > 50) {
+                    nav.classList.add('py-2', 'shadow-2xl');
+                    nav.classList.remove('py-4');
+                } else {
+                    nav.classList.remove('py-2', 'shadow-2xl');
+                    nav.classList.add('py-4');
+                }
+            });
+        };
+    </script>
+</body>
+</html>
